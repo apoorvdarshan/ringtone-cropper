@@ -132,7 +132,7 @@ Open [localhost:3005](http://localhost:3005). This editor lives in `local/` and 
 
 ## Built by Apoorv Darshan
 
-[X · @apoorvdarshan](https://x.com/apoorvdarshan) · [LinkedIn](https://www.linkedin.com/in/apoorvdarshan/) · [Instagram · @apoorvcodes](https://www.instagram.com/apoorvcodes/) · [GitHub · @apoorvdarshan](https://github.com/apoorvdarshan)
+[X · @apoorvdarshan](https://x.com/apoorvdarshan) · [LinkedIn](https://www.linkedin.com/in/apoorvdarshan/) · [Instagram · @apoorvxi](https://www.instagram.com/apoorvxi/) · [GitHub · @apoorvdarshan](https://github.com/apoorvdarshan)
 
 Ideas, bugs, or feedback? [Open a GitHub issue](https://github.com/apoorvdarshan/ringtone-cropper/issues). Please keep private audio and personal information out of public issues.
 
