@@ -1,6 +1,7 @@
 import { FFmpeg } from "/vendor/ffmpeg/index.js";
 import { fetchFile } from "/vendor/util/index.js";
 import { DEFAULT_LENGTH, MIN_LENGTH as MIN_LEN, MAX_LENGTH as MAX_LEN, fitSelection, initialDevice } from "/selection.mjs";
+import { formatVisits, loadVisits } from "/visits.mjs";
 
 const CORE = "https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/esm";
 const CORE_WASM_BYTES = 32.1e6; // uncompressed ffmpeg-core.wasm, for the download progress label
@@ -37,6 +38,13 @@ const toneName = (name) => {
     .replace(/\s{2,}/g, " ").trim();
   return (tidy || baseName(name)).slice(0, 60);
 };
+
+// ---------- visitor count ----------
+// The footer count stays hidden unless it loads. It starts first so it doesn't depend on the editor.
+loadVisits((visits) => {
+  $("visitCount").textContent = formatVisits(visits);
+  $("visits").hidden = false;
+});
 
 // ---------- ffmpeg (lazy) ----------
 async function fetchBlobURL(url, type, onBytes) {
