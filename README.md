@@ -1,20 +1,24 @@
 # Ringtone Cropper
 
-**Your favorite moment. Your next ringtone.**
-
-Make high-quality ringtones for **Android and iPhone** from an audio file or a YouTube link. Choose the moment, fine-tune the sound, and download it from your browser.
+Turn a favorite part of a recording into an **Android MP3** or an **iPhone M4A** for GarageBand. Drop an audio or video file into the editor, trim it on the waveform, and download the clip. Files from your device stay in your browser. No account required.
 
 [Open the editor](https://ringtone.apoorvdarshan.com) · [Source code](https://github.com/apoorvdarshan/ringtone-cropper) · [Report an issue](https://github.com/apoorvdarshan/ringtone-cropper/issues)
 
-Like Ringtone Cropper? [Upvote us on Product Hunt](https://www.producthunt.com/products/ringtone-cropper).
+## Make your first ringtone
 
-## Make it yours
+1. **Load a track.** Choose a file, drop it onto the waveform, or paste a YouTube link you have permission to download and select **Import audio**.
+2. **Find the part you want.** The editor suggests the loudest 30 seconds, or the whole track if it’s shorter. Drag the selection to your favorite line. Choose **15s**, **30s**, or **40s**, drag either edge, or enter start and end times.
+3. **Listen to the loop.** Turn on repeat preview to hear how the ending leads back into the start. Adjust **Fade in** and **Fade out** to soften abrupt cuts. **Normalize volume** is optional.
+4. **Choose your phone** and select **Download ringtone**. Android selects MP3; iPhone selects M4A. Keep GarageBand clips to **30 seconds or less** to avoid automatic trimming. [Set the ringtone on your phone](#put-it-on-your-phone).
 
-1. **Bring your audio.** Paste a permitted YouTube link, choose a file, or drop audio/video onto the editor.
-2. **Pick the moment.** Start with exactly **30 seconds**, choose **15 / 30 / 40 seconds**, or adjust the selection and start/end times yourself.
-3. **Save for your phone.** Choose Android or iPhone, preview the clip, and download your ringtone.
+**Example:** For a chorus that starts at 1:12, choose **30s** and move the selection to 1:12–1:42. If the first syllable sounds clipped, press <kbd>←</kbd> once to start a tenth of a second earlier.
 
-The editor starts on the loudest stretch of the track as a useful first suggestion. Drag the waveform selection, resize its ends, or use the arrow keys to move it precisely. Repeat preview, fade in/out, and optional volume normalization help finish the clip.
+| With the waveform selection focused | Action |
+| --- | --- |
+| <kbd>Space</kbd> | Play or stop the preview |
+| <kbd>←</kbd> / <kbd>→</kbd> | Move the clip by 0.1 seconds |
+| <kbd>Shift</kbd> + <kbd>←</kbd> / <kbd>→</kbd> | Move the clip by 1 second |
+| <kbd>Home</kbd> / <kbd>End</kbd> | Move to the beginning or end of the track |
 
 Choose **Light**, **Dark**, or **System** appearance. System is the default and follows your device's setting; your choice is remembered locally in your browser.
 
@@ -49,7 +53,7 @@ Sources can be up to **20 minutes / 100 MiB**; clips can be up to **40 seconds**
 
 [Apple's ringtone instructions](https://support.apple.com/en-us/120692) · [Importing audio into GarageBand](https://support.apple.com/guide/garageband-iphone/chsab9d208e/ios)
 
-The website creates the audio file; your phone's apps/settings apply it as a ringtone. No account is needed to use the editor.
+The editor saves the audio file. Your phone applies it as a ringtone.
 
 ## Where the audio goes
 
@@ -138,6 +142,6 @@ Ideas, bugs, or feedback? [Open a GitHub issue](https://github.com/apoorvdarshan
 
 ## Support my work
 
-If Ringtone Cropper helped you make something you love, you can support my work:
+Like Ringtone Cropper? [Upvote it on Product Hunt](https://www.producthunt.com/products/ringtone-cropper) or support my work:
 
 [Ko-fi](https://ko-fi.com/apoorvdarshan) · [PayPal](https://paypal.me/apoorvdarshan) · [GitHub Sponsors](https://github.com/sponsors/apoorvdarshan)
